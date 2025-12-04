@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<!-- Define codificação UTF-8 para suportar caracteres especiais -->
+<meta charset="utf-8">
+<!-- Configura viewport para responsividade em dispositivos móveis -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Título da página -->
+<title>Questão 4 - Pilha ou Eletrólise</title>
+<!-- Importa framework Bootstrap para estilização -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<!-- Importa estilos customizados -->
+<link rel="stylesheet" href="css/questao.css">
+</head>
+<body>
+<!-- Container principal com margem -->
+<div class="container my-4">
+  <!-- Card principal contendo o conteúdo da questão -->
+  <div class="card">
+    <!-- Cabeçalho do card com título -->
+    <div class="card-header text-center"><h2>Pilha ou Eletrólise?</h2></div>
+    <!-- Corpo do card com formulário e resultados -->
+    <div class="card-body">
+      <!-- Explicação teórica sobre espontaneidade de reações -->
+      <p class="explicacao">
+        Um potencial (E) positivo indica que a reação pode ocorrer de forma espontânea (pilha).
+        Um E negativo indica que o processo não é espontâneo e precisa de energia (eletrólise).
+      </p>
+
+      <!-- Formulário para capturar o potencial de célula -->
+      <form id="formTipo">
+        <!-- Campo de entrada para o potencial em volts -->
+        <div class="form-group">
+          <label for="E">Potencial (E em V):</label>
+          <input id="E" type="number" step="0.01" class="form-control" required>
+        </div>
+        <!-- Botão para enviar o formulário e classificar o sistema -->
+        <button class="btn btn-primary" type="submit">Classificar</button>
+      </form>
+
+      <!-- Separador visual -->
+      <hr>
+      <!-- Mensagem exibida enquanto o usuário não preenche o formulário -->
+      <p id="mensagemInicial" class="text-center text-muted">Aguardando valor...</p>
+      <!-- Seção de resultados (inicialmente oculta, exibida após envio do formulário) -->
+      <div id="dadosResultado" style="display:none;">
+        <!-- Exibe a classificação do sistema (Pilha ou Eletrólise) -->
+        <p>Sistema: <strong id="sistema"></strong></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Importa script JavaScript para classificar o sistema eletroquímico -->
+<script src="js/questao4.js"></script>
+</body>
+</html>

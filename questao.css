@@ -1,0 +1,70 @@
+
+/* Estilos gerais para o corpo da página */
+body {
+    background: #eef2f3; /* Cor de fundo cinza claro */
+    font-family: Arial, sans-serif; /* Fonte padrão */
+    margin-bottom: 40px; /* Espaço na parte inferior */
+}
+
+/* Container principal com largura máxima */
+.container {
+    max-width: 900px; /* Limita a largura máxima do conteúdo */
+}
+
+/* Estilos do card principal */
+.card {
+    border-radius: 12px; /* Cantos arredondados */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08); /* Sombra suave */
+    margin-bottom: 20px; /* Espaço abaixo do card */
+}
+
+/* Estilos do cabeçalho do card */
+.card-header {
+    background: #046b48; /* Cor verde escuro */
+    color: white; /* Texto branco */
+    padding: 1rem 1.25rem; /* Espaçamento interno */
+    border-radius: 12px 12px 0 0; /* Cantos arredondados apenas na parte superior */
+}
+
+/* Estilos do corpo do card */
+.card-body {
+    padding: 1.25rem; /* Espaçamento interno */
+    background: #fff; /* Fundo branco */
+}
+
+/* Estilos do título (h2) */
+h2 { 
+    margin: 0; /* Remove margem padrão */
+    font-size: 1.4rem; /* Tamanho da fonte */
+}
+
+/* Estilos do parágrafo de explicação */
+p.explicacao {
+    font-size: 0.98rem; /* Tamanho ligeiramente menor */
+    line-height: 1.4; /* Espaçamento entre linhas */
+    margin-bottom: 1rem; /* Espaço abaixo */
+    color: #222; /* Cor de texto escura */
+}
+
+/* Estilos das labels do formulário */
+label { 
+    font-weight: 600; /* Texto em negrito */
+}
+
+/* Estilos do botão primário */
+.btn-primary {
+    background: #0051ff; /* Cor azul */
+    border: none; /* Remove borda padrão */
+    padding: 0.6rem 0.9rem; /* Espaçamento interno */
+}
+
+/* Estilos dos parágrafos e textos em negrito dos resultados */
+#dadosResultado p, #dadosResultado strong {
+    font-size: 1rem; /* Tamanho de fonte padrão */
+}
+
+/* Estilos de texto desativado/muted */
+.text-muted { 
+    color: #6c757d; /* Cor cinza para texto desativado */
+}
+

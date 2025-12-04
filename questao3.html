@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<!-- Define codificação UTF-8 para suportar caracteres especiais -->
+<meta charset="utf-8">
+<!-- Configura viewport para responsividade em dispositivos móveis -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Título da página -->
+<title>Questão 3 - Fluxo de Elétrons</title>
+<!-- Importa framework Bootstrap para estilização -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<!-- Importa estilos customizados -->
+<link rel="stylesheet" href="css/questao.css">
+</head>
+<body>
+<!-- Container principal com margem -->
+<div class="container my-4">
+  <!-- Card principal contendo o conteúdo da questão -->
+  <div class="card">
+    <!-- Cabeçalho do card com título -->
+    <div class="card-header text-center"><h2>Sentido do Fluxo de Elétrons</h2></div>
+    <!-- Corpo do card com formulário e resultados -->
+    <div class="card-body">
+      <!-- Explicação teórica sobre o fluxo de elétrons -->
+      <p class="explicacao">
+        Em uma pilha, os elétrons sempre fluem do eletrodo que <strong>perde elétrons</strong> (oxidação) para o que <strong>ganha elétrons</strong> (redução).
+        Aqui você informa os nomes das espécies e o sistema mostra o fluxo de elétrons.
+      </p>
+
+      <!-- Formulário para capturar as espécies que sofrem oxidação e redução -->
+      <form id="formEletrons">
+        <!-- Campo de entrada para a espécie que sofre oxidação (perde elétrons) -->
+        <div class="form-group">
+          <label for="ox">Quem perde elétrons? (ex.: Zn)</label>
+          <input id="ox" class="form-control" required>
+        </div>
+        <!-- Campo de entrada para a espécie que sofre redução (ganha elétrons) -->
+        <div class="form-group">
+          <label for="red">Quem ganha elétrons? (ex.: Cu)</label>
+          <input id="red" class="form-control" required>
+        </div>
+        <!-- Botão para enviar o formulário e analisar o fluxo -->
+        <button class="btn btn-primary" type="submit">Analisar</button>
+      </form>
+
+      <!-- Separador visual -->
+      <hr>
+      <!-- Mensagem exibida enquanto o usuário não preenche o formulário -->
+      <p id="mensagemInicial" class="text-center text-muted">Aguardando dados...</p>
+      <!-- Seção de resultados (inicialmente oculta, exibida após envio do formulário) -->
+      <div id="dadosResultado" style="display:none;">
+        <!-- Exibe a espécie que sofre oxidação -->
+        <p>Oxidação: <strong id="saidaOx"></strong></p>
+        <!-- Exibe a espécie que sofre redução -->
+        <p>Redução: <strong id="saidaRed"></strong></p>
+        <!-- Exibe o fluxo de elétrons com seta indicando direção -->
+        <p>Fluxo dos elétrons: <strong id="fluxo"></strong></p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Importa script JavaScript para processar o fluxo de elétrons -->
+<script src="js/questao3.js"></script>
+</body>
+</html>

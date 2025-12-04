@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<!-- Define codificação UTF-8 para suportar caracteres especiais -->
+<meta charset="utf-8">
+<!-- Configura viewport para responsividade em dispositivos móveis -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Título da página -->
+<title>Questão 2 - Cátodo e Ânodo</title>
+<!-- Importa framework Bootstrap para estilização -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<!-- Importa estilos customizados -->
+<link rel="stylesheet" href="css/questao.css">
+</head>
+<body>
+
+<!-- Container principal com margem -->
+<div class="container my-4">
+    <!-- Card principal contendo o conteúdo da questão -->
+    <div class="card">
+        <!-- Cabeçalho do card com título -->
+        <div class="card-header text-center">
+            <h2>Identificação de Cátodo e Ânodo</h2>
+        </div>
+
+        <!-- Corpo do card com formulário e resultados -->
+        <div class="card-body">
+            <!-- Explicação teórica da questão -->
+            <p class="explicacao">
+                Nesta questão, você compara os <strong>potenciais de redução</strong> de duas espécies.
+                A espécie com maior potencial de redução atua como <strong>cátodo</strong> (reduz), a de menor potencial atua como <strong>ânodo</strong> (oxida).
+            </p>
+
+            <!-- Formulário para capturar os potenciais de redução -->
+            <form id="formPilha">
+                <!-- Campo de entrada para o primeiro potencial -->
+                <div class="form-group">
+                    <label for="e1">Potencial de redução 1 (V):</label>
+                    <input id="e1" type="number" step="0.01" class="form-control" required>
+                </div>
+
+                <!-- Campo de entrada para o segundo potencial -->
+                <div class="form-group">
+                    <label for="e2">Potencial de redução 2 (V):</label>
+                    <input id="e2" type="number" step="0.01" class="form-control" required>
+                </div>
+
+                <!-- Botão para enviar o formulário e processar os dados -->
+                <button class="btn btn-primary" type="submit">Identificar</button>
+            </form>
+
+            <!-- Separador visual -->
+            <hr>
+
+            <!-- Mensagem exibida enquanto o usuário não preenche o formulário -->
+            <p id="mensagemInicial" class="text-center text-muted">Preencha os valores acima.</p>
+
+            <!-- Seção de resultados (inicialmente oculta, exibida após envio do formulário) -->
+            <div id="dadosResultado" style="display:none;">
+                <!-- Exibe qual espécie é o cátodo -->
+                <p>Cátodo: <strong id="catodo"></strong></p>
+                <!-- Exibe qual espécie é o ânodo -->
+                <p>Ânodo: <strong id="anodo"></strong></p>
+                <!-- Exibe a diferença de potencial (FEM da pilha) -->
+                <p>Diferença de potencial: <strong id="reacao"></strong> V</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Importa script JavaScript para processar os dados do formulário -->
+<script src="js/questao2.js"></script>
+</body>
+</html>
